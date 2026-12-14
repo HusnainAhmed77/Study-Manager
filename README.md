@@ -1,34 +1,75 @@
 # Study Manager
 
-A simple app to help students plan their exam studies.
+A TypeScript and Next.js application for organizing study tasks, projects, and academic productivity workflows.
 
-## Repository
-https://github.com/HusnainAhmed77/Study-Manager
+## Overview
 
-## How to Start
+A TypeScript and Next.js application for organizing study tasks, projects, and academic productivity workflows.
 
-### 1. Install
-Open your terminal/command prompt and run:
-```
+## Features
+
+- Task and project organization
+- responsive study dashboard
+- reusable Next.js components
+- TypeScript-based implementation
+
+## Tech Stack
+
+- **Frontend:** Next.js, React, TypeScript
+- **Styling:** CSS/Tailwind CSS where configured
+- **Package manager:** npm
+
+## Prerequisites
+
+- Node.js 18 or newer
+- npm
+
+## Installation
+
+```bash
+git clone https://github.com/HusnainAhmed77/Study-Manager.git
+cd Study-Manager
 npm install
 ```
 
-### 2. Start the App
-Run this command:
-```
+## Usage
+
+```bash
 npm run dev
 ```
+Open `http://localhost:3000` in a browser.
 
-### 3. Open in Browser
-Go to: http://localhost:3000
+For a production build:
+```bash
+npm run build
+npm start
+```
 
-## How to Use
+## Repository Structure
 
-1. **Add Exams** - Go to Exams page, click Add Subject, enter subject name and exam date
-2. **Generate Tasks** - Click "Generate Study Plan" on Dashboard to create daily tasks
-3. **Track Progress** - Move tasks through To Do → In Progress → Done
-4. **Check Progress** - View your stats on Progress page
-5. **Get Music** - Select your mood on Music page for study playlists
+```text
+.gitattributes
+.gitignore
+README.md
+eslint.config.mjs
+next.config.ts
+package-lock.json
+package.json
+public
+src
+tsconfig.json
+```
 
-## Stop the App
-Press Ctrl + C in the terminal
+## Data and Model Notes
+
+- Verify the repository dataset or model artifacts before deploying or using predictions for real-world decisions.
+- Notebook outputs and pre-trained artifacts may reflect the environment and data available at the time of training.
+- This project is for educational and demonstration purposes unless explicitly stated otherwise.
+
+## Contributing
+
+Contributions are welcome. Please open an issue describing a bug or enhancement before submitting a pull request.
+
+## License
+
+A license is not specified in the repository. Ask the repository owner before reuse or redistribution.
